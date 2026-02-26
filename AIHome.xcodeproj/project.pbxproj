@@ -1,0 +1,415 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		121F0005CFB5B986B80110B2 /* HomeViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6117D63C1C7D17AF69DFA6BC /* HomeViewModel.swift */; };
+		142886114F02A9A958B435CD /* AIHomeApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = A918FC62789BAE7CD72751E0 /* AIHomeApp.swift */; };
+		38217AE2DC9C725D6522F8C4 /* MapWidgetView.swift in Sources */ = {isa = PBXBuildFile; fileRef = E23FA8785683F27038534458 /* MapWidgetView.swift */; };
+		3AD89798AF53A99033335B26 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 7D436192D19D2DC0FF2562F9 /* Assets.xcassets */; };
+		55489676B67EEDB1C81B63F8 /* BlackbirdTheme.swift in Sources */ = {isa = PBXBuildFile; fileRef = 589AF361982A296788685BB3 /* BlackbirdTheme.swift */; };
+		97DE4EE455FCA49D219DFF68 /* HomeView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4E53FFBD33BB0568317940EC /* HomeView.swift */; };
+		9D5328BB8AD2E3FBF0B6A561 /* LocationService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 96BA31766AF3631C9EA8D2DC /* LocationService.swift */; };
+		BA71CE5389ED794137493BD1 /* GreetingService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 921C7E0554665BB95904FA22 /* GreetingService.swift */; };
+		C64C893C2210334E0EC050D5 /* Restaurant.swift in Sources */ = {isa = PBXBuildFile; fileRef = 867E2D2C9C5964B0A62D3AD8 /* Restaurant.swift */; };
+		D45E9C66362B410AABFB68F6 /* FullMapView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 41BBE837F8A8C94FC99F89C4 /* FullMapView.swift */; };
+		E0D9CBA1DBCC03781C4F880C /* User.swift in Sources */ = {isa = PBXBuildFile; fileRef = F5581E7703F4CE1D9D1D1797 /* User.swift */; };
+		FD6D5DA23105B76C266FF93A /* TimeOfDayFilter.swift in Sources */ = {isa = PBXBuildFile; fileRef = E2858DDC1E4DB9BD26CE2A9D /* TimeOfDayFilter.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		2ED3ADD1A8C5E630DE58BCCE /* AIHome.app */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.application; path = AIHome.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		41BBE837F8A8C94FC99F89C4 /* FullMapView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FullMapView.swift; sourceTree = "<group>"; };
+		4E53FFBD33BB0568317940EC /* HomeView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HomeView.swift; sourceTree = "<group>"; };
+		589AF361982A296788685BB3 /* BlackbirdTheme.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BlackbirdTheme.swift; sourceTree = "<group>"; };
+		6117D63C1C7D17AF69DFA6BC /* HomeViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HomeViewModel.swift; sourceTree = "<group>"; };
+		7D436192D19D2DC0FF2562F9 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		867E2D2C9C5964B0A62D3AD8 /* Restaurant.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Restaurant.swift; sourceTree = "<group>"; };
+		921C7E0554665BB95904FA22 /* GreetingService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GreetingService.swift; sourceTree = "<group>"; };
+		96BA31766AF3631C9EA8D2DC /* LocationService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LocationService.swift; sourceTree = "<group>"; };
+		A918FC62789BAE7CD72751E0 /* AIHomeApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AIHomeApp.swift; sourceTree = "<group>"; };
+		E23FA8785683F27038534458 /* MapWidgetView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MapWidgetView.swift; sourceTree = "<group>"; };
+		E2858DDC1E4DB9BD26CE2A9D /* TimeOfDayFilter.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TimeOfDayFilter.swift; sourceTree = "<group>"; };
+		F5581E7703F4CE1D9D1D1797 /* User.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = User.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXGroup section */
+		1ABC0C9548F6785F17108D68 /* Theme */ = {
+			isa = PBXGroup;
+			children = (
+				589AF361982A296788685BB3 /* BlackbirdTheme.swift */,
+			);
+			path = Theme;
+			sourceTree = "<group>";
+		};
+		1CB4AF80B14AC97D724A1180 /* Sources */ = {
+			isa = PBXGroup;
+			children = (
+				2D4597AD541C704CD420FACC /* App */,
+				4E484C147F0640BCE831B0F1 /* Models */,
+				A650DA452EC3F98707A6544C /* Services */,
+				1ABC0C9548F6785F17108D68 /* Theme */,
+				EA9988E9F7E13BFF4453BF36 /* ViewModels */,
+				2D8F169A040B6B2018F2A27B /* Views */,
+			);
+			name = Sources;
+			path = AIHome/Sources;
+			sourceTree = "<group>";
+		};
+		2D4597AD541C704CD420FACC /* App */ = {
+			isa = PBXGroup;
+			children = (
+				A918FC62789BAE7CD72751E0 /* AIHomeApp.swift */,
+			);
+			path = App;
+			sourceTree = "<group>";
+		};
+		2D8F169A040B6B2018F2A27B /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				3ED3C735A3151D26FCA00C15 /* Home */,
+				4E1066C44C1F6929DFB3B728 /* Map */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		3ED3C735A3151D26FCA00C15 /* Home */ = {
+			isa = PBXGroup;
+			children = (
+				4E53FFBD33BB0568317940EC /* HomeView.swift */,
+				E23FA8785683F27038534458 /* MapWidgetView.swift */,
+			);
+			path = Home;
+			sourceTree = "<group>";
+		};
+		4E1066C44C1F6929DFB3B728 /* Map */ = {
+			isa = PBXGroup;
+			children = (
+				41BBE837F8A8C94FC99F89C4 /* FullMapView.swift */,
+			);
+			path = Map;
+			sourceTree = "<group>";
+		};
+		4E484C147F0640BCE831B0F1 /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				867E2D2C9C5964B0A62D3AD8 /* Restaurant.swift */,
+				E2858DDC1E4DB9BD26CE2A9D /* TimeOfDayFilter.swift */,
+				F5581E7703F4CE1D9D1D1797 /* User.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		7A188AFB56A5D38D598A6D97 /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				7D436192D19D2DC0FF2562F9 /* Assets.xcassets */,
+			);
+			name = Resources;
+			path = AIHome/Resources;
+			sourceTree = "<group>";
+		};
+		7FDD9473CE11E9850E6AC195 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				2ED3ADD1A8C5E630DE58BCCE /* AIHome.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		A650DA452EC3F98707A6544C /* Services */ = {
+			isa = PBXGroup;
+			children = (
+				921C7E0554665BB95904FA22 /* GreetingService.swift */,
+				96BA31766AF3631C9EA8D2DC /* LocationService.swift */,
+			);
+			path = Services;
+			sourceTree = "<group>";
+		};
+		DFEC6A929F07B01133C0ADCC = {
+			isa = PBXGroup;
+			children = (
+				7A188AFB56A5D38D598A6D97 /* Resources */,
+				1CB4AF80B14AC97D724A1180 /* Sources */,
+				7FDD9473CE11E9850E6AC195 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		EA9988E9F7E13BFF4453BF36 /* ViewModels */ = {
+			isa = PBXGroup;
+			children = (
+				6117D63C1C7D17AF69DFA6BC /* HomeViewModel.swift */,
+			);
+			path = ViewModels;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		A40C51D619D41AFDE52A3686 /* AIHome */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = F1B38CD7E01A6F75C7F00DA5 /* Build configuration list for PBXNativeTarget "AIHome" */;
+			buildPhases = (
+				6FF0AF55CF90428FBAF0EB46 /* Sources */,
+				6D81EBC416FA97B70ADDFF9A /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = AIHome;
+			packageProductDependencies = (
+			);
+			productName = AIHome;
+			productReference = 2ED3ADD1A8C5E630DE58BCCE /* AIHome.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		55F421B7A76B8CC1B61D3916 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1600;
+			};
+			buildConfigurationList = 3D787FA6106F9405CAA64415 /* Build configuration list for PBXProject "AIHome" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = DFEC6A929F07B01133C0ADCC;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				A40C51D619D41AFDE52A3686 /* AIHome */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		6D81EBC416FA97B70ADDFF9A /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				3AD89798AF53A99033335B26 /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		6FF0AF55CF90428FBAF0EB46 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				142886114F02A9A958B435CD /* AIHomeApp.swift in Sources */,
+				55489676B67EEDB1C81B63F8 /* BlackbirdTheme.swift in Sources */,
+				D45E9C66362B410AABFB68F6 /* FullMapView.swift in Sources */,
+				BA71CE5389ED794137493BD1 /* GreetingService.swift in Sources */,
+				97DE4EE455FCA49D219DFF68 /* HomeView.swift in Sources */,
+				121F0005CFB5B986B80110B2 /* HomeViewModel.swift in Sources */,
+				9D5328BB8AD2E3FBF0B6A561 /* LocationService.swift in Sources */,
+				38217AE2DC9C725D6522F8C4 /* MapWidgetView.swift in Sources */,
+				C64C893C2210334E0EC050D5 /* Restaurant.swift in Sources */,
+				FD6D5DA23105B76C266FF93A /* TimeOfDayFilter.swift in Sources */,
+				E0D9CBA1DBCC03781C4F880C /* User.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		00526B8EC609221FDF8CCE06 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		6AE881374A0E6A4965B258EB /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				CURRENT_PROJECT_VERSION = 1;
+				INFOPLIST_FILE = AIHome/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.blackbird.aihome;
+				SDKROOT = iphoneos;
+				SUPPORTS_XR_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SWIFT_VERSION = 5.9;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Release;
+		};
+		A20C33F6C84D46EAA359F113 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+		D051E7EADEB180D0A8D698F4 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				CURRENT_PROJECT_VERSION = 1;
+				INFOPLIST_FILE = AIHome/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.blackbird.aihome;
+				SDKROOT = iphoneos;
+				SUPPORTS_XR_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SWIFT_VERSION = 5.9;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Debug;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		3D787FA6106F9405CAA64415 /* Build configuration list for PBXProject "AIHome" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				00526B8EC609221FDF8CCE06 /* Debug */,
+				A20C33F6C84D46EAA359F113 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		F1B38CD7E01A6F75C7F00DA5 /* Build configuration list for PBXNativeTarget "AIHome" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				D051E7EADEB180D0A8D698F4 /* Debug */,
+				6AE881374A0E6A4965B258EB /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 55F421B7A76B8CC1B61D3916 /* Project object */;
+}
